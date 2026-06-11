@@ -1,0 +1,31 @@
+public class Tableandchair {
+  public static void main (String[] args) {
+
+      String[] drawing ={
+
+              "X                                         X",
+              "X                                         X",
+              "X          XXXXXXXXXXXXXXXXX              X",
+              "X          X               X              X",
+              "X          X               X              X",
+              "XXXXXXXXX  X               X    XXXXXXXXX X",
+              "X       X  X               X    X         X",
+              "X       X  X               X    X         X",
+              "X       X  X               X    X         X",
+              "X       X  X               X    X         X",
+
+      };
+
+           for (String line : drawing) {
+
+               System.out.println(line);
+           };
+
+
+
+
+
+
+  }
+
+}
